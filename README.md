@@ -70,7 +70,7 @@ still break it. If that happens, please [open an issue](../../issues).
 
 ## Privacy
 
-LiveHop collects no data at all. See the [privacy policy](store/privacy-policy.html).
+LiveHop collects no data at all. See the [privacy policy](https://leerbox.github.io/livehop/store/privacy-policy.html).
 
 ## License
 
