@@ -1,0 +1,5 @@
+# Built packages are attached to GitHub Releases instead
+*.zip
+
+# Local-only store submission notes
+store/SUBMISSION_TEXTS.md

@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "LiveHop – Scroll to Switch LIVEs",
+    "description": "Extension full name shown in Chrome Web Store and extensions page"
+  },
+  "extShortName": {
+    "message": "LiveHop",
+    "description": "Short extension name"
+  },
+  "extDescription": {
+    "message": "Hop between TikTok LIVE streams with your mouse wheel. Just hover the LIVE player and scroll.",
+    "description": "Extension description (max 132 characters)"
+  }
+}
